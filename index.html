@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Piedra, Papel, Tijeras, Lagarto, Spock</title>
+        <script src="juego.js"></script>
+        <style>
+            body {
+                font-family: 'Arial', sans-serif;
+                max-width: 600px;
+                margin: 0 auto;
+                padding: 20px;
+                background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+                color: #333;
+                min-height: 100vh;
+            }
+            
+            h1 {
+                text-align: center;
+                margin-bottom: 30px;
+                color: #2c3e50;
+                font-size: 2.5em;
+            }
+            
+            .game-container {
+                background: rgba(255,255,255,0.8);
+                padding: 30px;
+                border-radius: 10px;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            }
+            
+            .buttons-container {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 15px;
+                justify-content: center;
+                margin-bottom: 30px;
+            }
+            
+            button {
+                padding: 15px 25px;
+                font-size: 16px;
+                border: none;
+                border-radius: 8px;
+                background: linear-gradient(45deg, #74b9ff, #0984e3);
+                color: white;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            }
+            
+            button:hover {
+                transform: translateY(-2px);
+                box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+                background: linear-gradient(45deg, #0984e3, #74b9ff);
+            }
+            
+            .voice-info {
+                background: rgba(116, 185, 255, 0.1);
+                padding: 20px;
+                border-radius: 8px;
+                margin-top: 20px;
+                text-align: center;
+                border-left: 4px solid #74b9ff;
+            }
+            
+            .voice-info h3 {
+                margin-top: 0;
+                margin-bottom: 15px;
+                color: #2c3e50;
+            }
+            
+            .voice-details {
+                background: rgba(255,255,255,0.5);
+                padding: 15px;
+                border-radius: 6px;
+                margin: 15px 0;
+            }
+            
+            .test-button {
+                background: linear-gradient(45deg, #00b894, #00a085);
+                margin-top: 10px;
+            }
+            
+            .test-button:hover {
+                background: linear-gradient(45deg, #00a085, #00b894);
+            }
+        </style>
+    </head>
+    <body>
+        <div class="game-container">
+            <h1>🪨 📄 ✂️ 🦎 🖖</h1>
+            <h1>Piedra, Papel, Tijeras, Lagarto, Spock</h1>
+            
+            <div class="buttons-container">
+                <button onclick="opcion(0);">🪨 PIEDRA</button>
+                <button onclick="opcion(1);">📄 PAPEL</button>
+                <button onclick="opcion(2);">✂️ TIJERA</button>
+                <button onclick="opcion(3);">🦎 LAGARTO</button>
+                <button onclick="opcion(4);">🖖 SPOCK</button>
+            </div>
+            
+            <div class="voice-info">
+                <h3>🎤 Voz del CPU</h3>
+                <div class="voice-details">
+                    <p><strong>Estado:</strong> Voz del navegador activa</p>
+                    <p><strong>Funcionalidad:</strong> Sin configuración externa requerida</p>
+                </div>
+                <button class="test-button" onclick="probarVozCPU()">🎵 Probar Voz del CPU</button>
+            </div>
+        </div>
+    </body>
+</html>
