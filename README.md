@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎮 Piedra, Papel, Tijeras, Lagarto, Spock
 
 Un juego clásico con voz del navegador integrada.
@@ -89,3 +90,7 @@ Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 ---
 
 **¡Disfruta jugando con voz integrada del navegador!** 🎮🎤 
+=======
+# piedra_papel_tijeras
+Juego interactivo de piedra, papel y tijeras
+>>>>>>> cd14b888109af2d364df8dfb58066438913260c0
